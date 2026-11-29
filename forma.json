@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T20:55:29.262927+00:00",
+  "fetchedAt": "2026-11-29T02:04:28.262731+00:00",
   "sourceUrl": "https://www.flashscore.com.br/futebol/brasil/brasileirao-serie-a/classificacao/hdLUdQGi/forma/geral/5/",
   "teams": [
     {
@@ -412,17 +412,17 @@
           "score": "2–1"
         },
         {
-          "id": "Ghn7iaNE",
-          "date": 1789171200000,
-          "home": "Coritiba",
+          "id": "fLt2NVW1",
+          "date": 1778455800000,
+          "home": "Vasco",
           "away": "Athletico-PR",
-          "hg": 3,
-          "ag": 3,
-          "round": "Rodada 27",
-          "points": 1,
-          "opponent": "Coritiba",
+          "hg": 1,
+          "ag": 0,
+          "round": "",
+          "points": 0,
+          "opponent": "Vasco",
           "venue": "Fora",
-          "score": "3–3"
+          "score": "0–1"
         }
       ],
       "goalsFor": 56,
@@ -573,11 +573,24 @@
     {
       "id": 118,
       "name": "Bahia",
-      "points": 54,
-      "played": 36,
-      "lastMatchId": "v5xhrPKs",
-      "lastMatchDate": 1795293000000,
+      "points": 57,
+      "played": 37,
+      "lastMatchId": "lfxHxLlJ",
+      "lastMatchDate": 1795910400000,
       "recent": [
+        {
+          "id": "lfxHxLlJ",
+          "date": 1795910400000,
+          "home": "Botafogo",
+          "away": "Bahia",
+          "hg": 1,
+          "ag": 2,
+          "round": "Rodada 37",
+          "points": 3,
+          "opponent": "Botafogo",
+          "venue": "Fora",
+          "score": "2–1"
+        },
         {
           "id": "v5xhrPKs",
           "date": 1795293000000,
@@ -694,23 +707,10 @@
           "opponent": "Athletico-PR",
           "venue": "Fora",
           "score": "1–2"
-        },
-        {
-          "id": "OIkFkwhR",
-          "date": 1789426800000,
-          "home": "Bahia",
-          "away": "Remo",
-          "hg": 2,
-          "ag": 1,
-          "round": "Rodada 27",
-          "points": 3,
-          "opponent": "Remo",
-          "venue": "Casa",
-          "score": "2–1"
         }
       ],
-      "goalsFor": 50,
-      "goalsAgainst": 46
+      "goalsFor": 52,
+      "goalsAgainst": 47
     },
     {
       "id": 135,
@@ -1548,17 +1548,17 @@
           "score": "0–5"
         },
         {
-          "id": "Ghn7iaNE",
-          "date": 1789171200000,
+          "id": "lnn4Y4bn",
+          "date": 1786231800000,
           "home": "Coritiba",
-          "away": "Athletico-PR",
-          "hg": 3,
-          "ag": 3,
-          "round": "Rodada 27",
-          "points": 1,
-          "opponent": "Athletico-PR",
+          "away": "Chapecoense",
+          "hg": 2,
+          "ag": 1,
+          "round": "",
+          "points": 3,
+          "opponent": "Chapecoense",
           "venue": "Casa",
-          "score": "3–3"
+          "score": "2–1"
         }
       ],
       "goalsFor": 41,
@@ -1710,10 +1710,23 @@
       "id": 120,
       "name": "Botafogo",
       "points": 43,
-      "played": 36,
-      "lastMatchId": "86sbQjad",
-      "lastMatchDate": 1795474800000,
+      "played": 37,
+      "lastMatchId": "lfxHxLlJ",
+      "lastMatchDate": 1795910400000,
       "recent": [
+        {
+          "id": "lfxHxLlJ",
+          "date": 1795910400000,
+          "home": "Botafogo",
+          "away": "Bahia",
+          "hg": 1,
+          "ag": 2,
+          "round": "Rodada 37",
+          "points": 0,
+          "opponent": "Bahia",
+          "venue": "Casa",
+          "score": "1–2"
+        },
         {
           "id": "86sbQjad",
           "date": 1795474800000,
@@ -1830,23 +1843,10 @@
           "opponent": "Mirassol",
           "venue": "Fora",
           "score": "0–2"
-        },
-        {
-          "id": "2c2gkfv2",
-          "date": 1789597800000,
-          "home": "Botafogo",
-          "away": "Grêmio",
-          "hg": 3,
-          "ag": 2,
-          "round": "Rodada 21",
-          "points": 3,
-          "opponent": "Grêmio",
-          "venue": "Casa",
-          "score": "3–2"
         }
       ],
-      "goalsFor": 47,
-      "goalsAgainst": 58
+      "goalsFor": 48,
+      "goalsAgainst": 60
     },
     {
       "id": 7848,

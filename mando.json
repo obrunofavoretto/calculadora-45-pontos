@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "fetchedAt": "2026-11-28T20:55:29.542271+00:00",
+  "fetchedAt": "2026-11-29T02:04:28.453369+00:00",
   "sourceUrl": "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2026_-_S%C3%A9rie_A",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -61,26 +61,26 @@
         "goalsAgainst": 20
       },
       "away": {
-        "played": 18,
-        "points": 24,
-        "wins": 6,
+        "played": 19,
+        "points": 27,
+        "wins": 7,
         "draws": 6,
         "losses": 6,
-        "goalsFor": 24,
-        "goalsAgainst": 26
+        "goalsFor": 26,
+        "goalsAgainst": 27
       }
     },
     {
       "id": 120,
       "name": "Botafogo",
       "home": {
-        "played": 18,
+        "played": 19,
         "points": 28,
         "wins": 7,
         "draws": 7,
-        "losses": 4,
-        "goalsFor": 28,
-        "goalsAgainst": 23
+        "losses": 5,
+        "goalsFor": 29,
+        "goalsAgainst": 25
       },
       "away": {
         "played": 18,
