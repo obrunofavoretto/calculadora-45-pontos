@@ -1,12 +1,12 @@
 {
   "league": 71,
   "season": 2026,
-  "fetchedAt": "2026-11-29T18:53:06.675122+00:00",
+  "fetchedAt": "2026-11-30T01:21:14.228606+00:00",
   "sourceUpdatedAt": null,
   "source": "Wikipédia — colaboradores do artigo",
   "sourceUrl": "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2026_-_S%C3%A9rie_A",
   "sourceHistoryUrl": "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2026_-_S%C3%A9rie_A?action=history",
-  "sourceRevision": "73581283",
+  "sourceRevision": "73586537",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "notice": "Extração e normalização dos pontos e jogos da tabela comunitária. A data de consulta não garante atualização após cada partida.",
@@ -14,8 +14,8 @@
     {
       "id": 127,
       "name": "Flamengo",
-      "points": 80,
-      "played": 36
+      "points": 81,
+      "played": 37
     },
     {
       "id": 121,
@@ -39,7 +39,7 @@
       "id": 134,
       "name": "Athletico Paranaense",
       "points": 57,
-      "played": 36
+      "played": 37
     },
     {
       "id": 118,
@@ -48,22 +48,28 @@
       "played": 37
     },
     {
+      "id": 128,
+      "name": "Santos",
+      "points": 53,
+      "played": 37
+    },
+    {
       "id": 1062,
       "name": "Atlético Mineiro",
       "points": 52,
-      "played": 36
+      "played": 37
     },
     {
       "id": 794,
       "name": "Red Bull Bragantino",
       "points": 50,
-      "played": 36
+      "played": 37
     },
     {
-      "id": 128,
-      "name": "Santos",
+      "id": 133,
+      "name": "Vasco da Gama",
       "points": 50,
-      "played": 36
+      "played": 37
     },
     {
       "id": 126,
@@ -72,22 +78,28 @@
       "played": 37
     },
     {
-      "id": 133,
-      "name": "Vasco da Gama",
-      "points": 47,
-      "played": 36
-    },
-    {
       "id": 147,
       "name": "Coritiba",
-      "points": 45,
-      "played": 36
+      "points": 46,
+      "played": 37
     },
     {
       "id": 136,
       "name": "Vitória",
       "points": 44,
-      "played": 36
+      "played": 37
+    },
+    {
+      "id": 131,
+      "name": "Corinthians",
+      "points": 44,
+      "played": 37
+    },
+    {
+      "id": 7848,
+      "name": "Mirassol",
+      "points": 44,
+      "played": 37
     },
     {
       "id": 120,
@@ -96,28 +108,16 @@
       "played": 37
     },
     {
-      "id": 131,
-      "name": "Corinthians",
+      "id": 119,
+      "name": "Internacional",
       "points": 41,
-      "played": 36
+      "played": 37
     },
     {
       "id": 130,
-      "name": "Grêmio",
+      "name": "Grêmio[c]",
       "points": 41,
-      "played": 36
-    },
-    {
-      "id": 7848,
-      "name": "Mirassol",
-      "points": 41,
-      "played": 36
-    },
-    {
-      "id": 119,
-      "name": "Internacional",
-      "points": 38,
-      "played": 36
+      "played": 37
     },
     {
       "id": 1198,

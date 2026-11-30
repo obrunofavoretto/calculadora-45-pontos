@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "fetchedAt": "2026-11-29T18:53:08.909463+00:00",
+  "fetchedAt": "2026-11-30T01:21:16.984940+00:00",
   "sourceUrl": "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2026_-_S%C3%A9rie_A",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -17,26 +17,26 @@
         "goalsAgainst": 20
       },
       "away": {
-        "played": 18,
+        "played": 19,
         "points": 22,
         "wins": 6,
         "draws": 4,
-        "losses": 8,
+        "losses": 9,
         "goalsFor": 24,
-        "goalsAgainst": 27
+        "goalsAgainst": 30
       }
     },
     {
       "id": 1062,
       "name": "Atlético Mineiro",
       "home": {
-        "played": 18,
+        "played": 19,
         "points": 36,
         "wins": 10,
         "draws": 6,
-        "losses": 2,
+        "losses": 3,
         "goalsFor": 28,
-        "goalsAgainst": 19
+        "goalsAgainst": 21
       },
       "away": {
         "played": 18,
@@ -118,13 +118,13 @@
       "id": 131,
       "name": "Corinthians",
       "home": {
-        "played": 18,
-        "points": 25,
-        "wins": 7,
+        "played": 19,
+        "points": 28,
+        "wins": 8,
         "draws": 4,
         "losses": 7,
-        "goalsFor": 22,
-        "goalsAgainst": 17
+        "goalsFor": 25,
+        "goalsAgainst": 18
       },
       "away": {
         "played": 18,
@@ -140,13 +140,13 @@
       "id": 147,
       "name": "Coritiba",
       "home": {
-        "played": 18,
-        "points": 23,
+        "played": 19,
+        "points": 24,
         "wins": 6,
-        "draws": 5,
+        "draws": 6,
         "losses": 7,
-        "goalsFor": 22,
-        "goalsAgainst": 22
+        "goalsFor": 24,
+        "goalsAgainst": 24
       },
       "away": {
         "played": 18,
@@ -193,13 +193,13 @@
         "goalsAgainst": 14
       },
       "away": {
-        "played": 18,
-        "points": 35,
+        "played": 19,
+        "points": 36,
         "wins": 10,
-        "draws": 5,
+        "draws": 6,
         "losses": 3,
-        "goalsFor": 37,
-        "goalsAgainst": 17
+        "goalsFor": 39,
+        "goalsAgainst": 19
       }
     },
     {
@@ -237,25 +237,25 @@
         "goalsAgainst": 21
       },
       "away": {
-        "played": 18,
+        "played": 19,
         "points": 11,
         "wins": 2,
         "draws": 5,
-        "losses": 11,
-        "goalsFor": 13,
-        "goalsAgainst": 26
+        "losses": 12,
+        "goalsFor": 14,
+        "goalsAgainst": 29
       }
     },
     {
       "id": 119,
       "name": "Internacional",
       "home": {
-        "played": 18,
-        "points": 23,
-        "wins": 6,
+        "played": 19,
+        "points": 26,
+        "wins": 7,
         "draws": 5,
         "losses": 7,
-        "goalsFor": 24,
+        "goalsFor": 25,
         "goalsAgainst": 22
       },
       "away": {
@@ -272,12 +272,12 @@
       "id": 7848,
       "name": "Mirassol",
       "home": {
-        "played": 18,
-        "points": 28,
-        "wins": 7,
+        "played": 19,
+        "points": 31,
+        "wins": 8,
         "draws": 7,
         "losses": 4,
-        "goalsFor": 24,
+        "goalsFor": 27,
         "goalsAgainst": 22
       },
       "away": {
@@ -325,13 +325,13 @@
         "goalsAgainst": 18
       },
       "away": {
-        "played": 18,
+        "played": 19,
         "points": 17,
         "wins": 4,
         "draws": 5,
-        "losses": 9,
+        "losses": 10,
         "goalsFor": 16,
-        "goalsAgainst": 23
+        "goalsAgainst": 24
       }
     },
     {
@@ -369,13 +369,13 @@
         "goalsAgainst": 23
       },
       "away": {
-        "played": 18,
-        "points": 25,
-        "wins": 7,
+        "played": 19,
+        "points": 28,
+        "wins": 8,
         "draws": 4,
         "losses": 7,
-        "goalsFor": 28,
-        "goalsAgainst": 28
+        "goalsFor": 31,
+        "goalsAgainst": 30
       }
     },
     {
@@ -413,12 +413,12 @@
         "goalsAgainst": 25
       },
       "away": {
-        "played": 18,
-        "points": 17,
-        "wins": 4,
+        "played": 19,
+        "points": 20,
+        "wins": 5,
         "draws": 5,
         "losses": 9,
-        "goalsFor": 20,
+        "goalsFor": 22,
         "goalsAgainst": 27
       }
     },
@@ -426,13 +426,13 @@
       "id": 136,
       "name": "Vitória",
       "home": {
-        "played": 18,
+        "played": 19,
         "points": 35,
         "wins": 11,
         "draws": 2,
-        "losses": 5,
-        "goalsFor": 25,
-        "goalsAgainst": 17
+        "losses": 6,
+        "goalsFor": 27,
+        "goalsAgainst": 20
       },
       "away": {
         "played": 18,
