@@ -32,7 +32,8 @@ def collect(html):
     reference={s.CLUBS[s.normalized(r[1])]:r for r in table[1:] if r and r[0].isdigit()}
     for t in teams:
         for field,col in [('played','J'),('points','Pts'),('wins','V'),('draws','E'),('losses','D'),('goalsFor','GP'),('goalsAgainst','GC')]:
-            if t['home'][field]+t['away'][field]!=int(reference[t['id']][header.index(col)]):raise ValueError('Matriz diverge da tabela: '+t['name']+' / '+field)
+            published = int(s.normalized(reference[t['id']][header.index(col)]))
+            if t['home'][field]+t['away'][field]!=published:raise ValueError('Matriz diverge da tabela: '+t['name']+' / '+field)
         if any(t[v]['played']>19 for v in ('home','away')):raise ValueError('Mais de 19 jogos por mando')
     return {'season':2026,'fetchedAt':datetime.now(timezone.utc).isoformat(),'sourceUrl':s.SOURCE,'license':'CC BY-SA 4.0','teams':teams}
 
