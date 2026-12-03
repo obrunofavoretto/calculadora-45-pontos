@@ -42,7 +42,7 @@ def parse_table(html):
             if len(row)<=max(pi,ji) or not row[0].isdigit():continue
             name=normalized(row[1]);clubid=CLUBS.get(name)
             if clubid is None:raise ValueError('Time desconhecido na classificação: '+name)
-            points,played=int(row[pi]),int(row[ji])
+            points,played=int(normalized(row[pi])),int(row[ji])
             if not 0<=played<=38 or not 0<=points<=3*played:raise ValueError('Pontos ou jogos inválidos')
             teams.append({'id':clubid,'name':re.sub(r'\s*\([^)]*\)','',row[1]).strip(),'points':points,'played':played})
         if len(teams)==20 and len({t['id'] for t in teams})==20:candidates.append(teams)
