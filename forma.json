@@ -1,15 +1,28 @@
 {
-  "fetchedAt": "2026-12-02T10:57:37.650935+00:00",
+  "fetchedAt": "2026-12-03T04:05:28.543868+00:00",
   "sourceUrl": "https://www.flashscore.com.br/futebol/brasil/brasileirao-serie-a/classificacao/hdLUdQGi/forma/geral/5/",
   "teams": [
     {
       "id": 127,
       "name": "Flamengo",
-      "points": 81,
-      "played": 37,
-      "lastMatchId": "feR891Jt",
-      "lastMatchDate": 1795978800000,
+      "points": 82,
+      "played": 38,
+      "lastMatchId": "UXLX3cmI",
+      "lastMatchDate": 1796257800000,
       "recent": [
+        {
+          "id": "UXLX3cmI",
+          "date": 1796257800000,
+          "home": "Flamengo",
+          "away": "Chapecoense",
+          "hg": 0,
+          "ag": 0,
+          "round": "",
+          "points": 1,
+          "opponent": "Chapecoense",
+          "venue": "Casa",
+          "score": "0–0"
+        },
         {
           "id": "feR891Jt",
           "date": 1795978800000,
@@ -126,19 +139,6 @@
           "opponent": "Santos",
           "venue": "Fora",
           "score": "2–2"
-        },
-        {
-          "id": "GGUgrep1",
-          "date": 1789939800000,
-          "home": "Flamengo",
-          "away": "Red Bull Bragantino",
-          "hg": 2,
-          "ag": 1,
-          "round": "Rodada 28",
-          "points": 3,
-          "opponent": "Red Bull Bragantino",
-          "venue": "Casa",
-          "score": "2–1"
         }
       ],
       "goalsFor": 76,
@@ -147,11 +147,24 @@
     {
       "id": 121,
       "name": "Palmeiras",
-      "points": 74,
-      "played": 37,
-      "lastMatchId": "OzJP5JI5",
-      "lastMatchDate": 1795554000000,
+      "points": 75,
+      "played": 38,
+      "lastMatchId": "xvqaKIXb",
+      "lastMatchDate": 1796257800000,
       "recent": [
+        {
+          "id": "xvqaKIXb",
+          "date": 1796257800000,
+          "home": "Palmeiras",
+          "away": "Coritiba",
+          "hg": 1,
+          "ag": 1,
+          "round": "Rodada 38",
+          "points": 1,
+          "opponent": "Coritiba",
+          "venue": "Casa",
+          "score": "1–1"
+        },
         {
           "id": "OzJP5JI5",
           "date": 1795554000000,
@@ -268,32 +281,32 @@
           "opponent": "Bahia",
           "venue": "Casa",
           "score": "1–0"
-        },
-        {
-          "id": "C6IotQKU",
-          "date": 1789912800000,
-          "home": "Grêmio",
-          "away": "Palmeiras",
-          "hg": 0,
-          "ag": 0,
-          "round": "Rodada 28",
-          "points": 1,
-          "opponent": "Grêmio",
-          "venue": "Fora",
-          "score": "0–0"
         }
       ],
-      "goalsFor": 64,
-      "goalsAgainst": 29
+      "goalsFor": 65,
+      "goalsAgainst": 30
     },
     {
       "id": 134,
       "name": "Athletico Paranaense",
-      "points": 57,
-      "played": 37,
-      "lastMatchId": "8b9sgtZa",
-      "lastMatchDate": 1795987800000,
+      "points": 58,
+      "played": 38,
+      "lastMatchId": "UBSNIQDi",
+      "lastMatchDate": 1796257800000,
       "recent": [
+        {
+          "id": "UBSNIQDi",
+          "date": 1796257800000,
+          "home": "Athletico-PR",
+          "away": "São Paulo",
+          "hg": 1,
+          "ag": 1,
+          "round": "Rodada 38",
+          "points": 1,
+          "opponent": "São Paulo",
+          "venue": "Casa",
+          "score": "1–1"
+        },
         {
           "id": "8b9sgtZa",
           "date": 1795987800000,
@@ -410,32 +423,32 @@
           "opponent": "Atlético-MG",
           "venue": "Casa",
           "score": "2–2"
-        },
-        {
-          "id": "h0zfpxXo",
-          "date": 1789943400000,
-          "home": "Athletico-PR",
-          "away": "Bahia",
-          "hg": 2,
-          "ag": 1,
-          "round": "Rodada 28",
-          "points": 3,
-          "opponent": "Bahia",
-          "venue": "Casa",
-          "score": "2–1"
         }
       ],
-      "goalsFor": 56,
-      "goalsAgainst": 50
+      "goalsFor": 57,
+      "goalsAgainst": 51
     },
     {
       "id": 124,
       "name": "Fluminense",
       "points": 63,
-      "played": 37,
-      "lastMatchId": "8pU8vsK6",
-      "lastMatchDate": 1795820400000,
+      "played": 38,
+      "lastMatchId": "Ais7Id2B",
+      "lastMatchDate": 1796257800000,
       "recent": [
+        {
+          "id": "Ais7Id2B",
+          "date": 1796257800000,
+          "home": "Red Bull Bragantino",
+          "away": "Fluminense",
+          "hg": 2,
+          "ag": 1,
+          "round": "Rodada 38",
+          "points": 0,
+          "opponent": "Red Bull Bragantino",
+          "venue": "Fora",
+          "score": "1–2"
+        },
         {
           "id": "8pU8vsK6",
           "date": 1795820400000,
@@ -552,32 +565,32 @@
           "opponent": "Coritiba",
           "venue": "Casa",
           "score": "4–0"
-        },
-        {
-          "id": "dASMoUjg",
-          "date": 1789930800000,
-          "home": "Corinthians",
-          "away": "Fluminense",
-          "hg": 1,
-          "ag": 3,
-          "round": "Rodada 28",
-          "points": 3,
-          "opponent": "Corinthians",
-          "venue": "Fora",
-          "score": "3–1"
         }
       ],
-      "goalsFor": 57,
-      "goalsAgainst": 43
+      "goalsFor": 58,
+      "goalsAgainst": 45
     },
     {
       "id": 118,
       "name": "Bahia",
-      "points": 57,
-      "played": 37,
-      "lastMatchId": "lfxHxLlJ",
-      "lastMatchDate": 1795910400000,
+      "points": 60,
+      "played": 38,
+      "lastMatchId": "xxWVG4r4",
+      "lastMatchDate": 1796257800000,
       "recent": [
+        {
+          "id": "xxWVG4r4",
+          "date": 1796257800000,
+          "home": "Bahia",
+          "away": "Atlético-MG",
+          "hg": 2,
+          "ag": 1,
+          "round": "Rodada 38",
+          "points": 3,
+          "opponent": "Atlético-MG",
+          "venue": "Casa",
+          "score": "2–1"
+        },
         {
           "id": "lfxHxLlJ",
           "date": 1795910400000,
@@ -694,32 +707,32 @@
           "opponent": "Palmeiras",
           "venue": "Fora",
           "score": "0–1"
-        },
-        {
-          "id": "h0zfpxXo",
-          "date": 1789943400000,
-          "home": "Athletico-PR",
-          "away": "Bahia",
-          "hg": 2,
-          "ag": 1,
-          "round": "Rodada 28",
-          "points": 0,
-          "opponent": "Athletico-PR",
-          "venue": "Fora",
-          "score": "1–2"
         }
       ],
-      "goalsFor": 52,
-      "goalsAgainst": 47
+      "goalsFor": 54,
+      "goalsAgainst": 48
     },
     {
       "id": 135,
       "name": "Cruzeiro",
-      "points": 69,
-      "played": 37,
-      "lastMatchId": "8pU8vsK6",
-      "lastMatchDate": 1795820400000,
+      "points": 72,
+      "played": 38,
+      "lastMatchId": "G4C7GzXN",
+      "lastMatchDate": 1796257800000,
       "recent": [
+        {
+          "id": "G4C7GzXN",
+          "date": 1796257800000,
+          "home": "Cruzeiro",
+          "away": "Internacional",
+          "hg": 3,
+          "ag": 2,
+          "round": "Rodada 38",
+          "points": 3,
+          "opponent": "Internacional",
+          "venue": "Casa",
+          "score": "3–2"
+        },
         {
           "id": "8pU8vsK6",
           "date": 1795820400000,
@@ -836,32 +849,32 @@
           "opponent": "São Paulo",
           "venue": "Casa",
           "score": "2–0"
-        },
-        {
-          "id": "QDY1rG1b",
-          "date": 1789930800000,
-          "home": "Vitória",
-          "away": "Cruzeiro",
-          "hg": 1,
-          "ag": 3,
-          "round": "Rodada 28",
-          "points": 3,
-          "opponent": "Vitória",
-          "venue": "Fora",
-          "score": "3–1"
         }
       ],
-      "goalsFor": 60,
-      "goalsAgainst": 50
+      "goalsFor": 63,
+      "goalsAgainst": 52
     },
     {
       "id": 1062,
       "name": "Atlético Mineiro",
       "points": 52,
-      "played": 37,
-      "lastMatchId": "UDcjiK3C",
-      "lastMatchDate": 1795991400000,
+      "played": 38,
+      "lastMatchId": "xxWVG4r4",
+      "lastMatchDate": 1796257800000,
       "recent": [
+        {
+          "id": "xxWVG4r4",
+          "date": 1796257800000,
+          "home": "Bahia",
+          "away": "Atlético-MG",
+          "hg": 2,
+          "ag": 1,
+          "round": "Rodada 38",
+          "points": 0,
+          "opponent": "Bahia",
+          "venue": "Fora",
+          "score": "1–2"
+        },
         {
           "id": "UDcjiK3C",
           "date": 1795991400000,
@@ -978,32 +991,32 @@
           "opponent": "Athletico-PR",
           "venue": "Fora",
           "score": "2–2"
-        },
-        {
-          "id": "dKNS3gge",
-          "date": 1791063000000,
-          "home": "Atlético-MG",
-          "away": "Red Bull Bragantino",
-          "hg": 1,
-          "ag": 0,
-          "round": "Rodada 21",
-          "points": 3,
-          "opponent": "Red Bull Bragantino",
-          "venue": "Casa",
-          "score": "1–0"
         }
       ],
-      "goalsFor": 45,
-      "goalsAgainst": 43
+      "goalsFor": 46,
+      "goalsAgainst": 45
     },
     {
       "id": 128,
       "name": "Santos",
-      "points": 53,
-      "played": 37,
-      "lastMatchId": "S8PG7ulg",
-      "lastMatchDate": 1795978800000,
+      "points": 56,
+      "played": 38,
+      "lastMatchId": "tCkjMv3n",
+      "lastMatchDate": 1796257800000,
       "recent": [
+        {
+          "id": "tCkjMv3n",
+          "date": 1796257800000,
+          "home": "Santos",
+          "away": "Botafogo",
+          "hg": 4,
+          "ag": 0,
+          "round": "Rodada 38",
+          "points": 3,
+          "opponent": "Botafogo",
+          "venue": "Casa",
+          "score": "4–0"
+        },
         {
           "id": "S8PG7ulg",
           "date": 1795978800000,
@@ -1120,32 +1133,32 @@
           "opponent": "Flamengo",
           "venue": "Casa",
           "score": "2–2"
-        },
-        {
-          "id": "U3fuDcW8",
-          "date": 1790982000000,
-          "home": "São Paulo",
-          "away": "Santos",
-          "hg": 1,
-          "ag": 2,
-          "round": "Rodada 21",
-          "points": 3,
-          "opponent": "São Paulo",
-          "venue": "Fora",
-          "score": "2–1"
         }
       ],
-      "goalsFor": 54,
+      "goalsFor": 58,
       "goalsAgainst": 53
     },
     {
       "id": 794,
       "name": "Red Bull Bragantino",
-      "points": 50,
-      "played": 37,
-      "lastMatchId": "GUebkbYO",
-      "lastMatchDate": 1795987800000,
+      "points": 53,
+      "played": 38,
+      "lastMatchId": "Ais7Id2B",
+      "lastMatchDate": 1796257800000,
       "recent": [
+        {
+          "id": "Ais7Id2B",
+          "date": 1796257800000,
+          "home": "Red Bull Bragantino",
+          "away": "Fluminense",
+          "hg": 2,
+          "ag": 1,
+          "round": "Rodada 38",
+          "points": 3,
+          "opponent": "Fluminense",
+          "venue": "Casa",
+          "score": "2–1"
+        },
         {
           "id": "GUebkbYO",
           "date": 1795987800000,
@@ -1262,32 +1275,32 @@
           "opponent": "Mirassol",
           "venue": "Casa",
           "score": "1–1"
-        },
-        {
-          "id": "dKNS3gge",
-          "date": 1791063000000,
-          "home": "Atlético-MG",
-          "away": "Red Bull Bragantino",
-          "hg": 1,
-          "ag": 0,
-          "round": "Rodada 21",
-          "points": 0,
-          "opponent": "Atlético-MG",
-          "venue": "Fora",
-          "score": "0–1"
         }
       ],
-      "goalsFor": 46,
-      "goalsAgainst": 42
+      "goalsFor": 48,
+      "goalsAgainst": 43
     },
     {
       "id": 126,
       "name": "São Paulo",
-      "points": 48,
-      "played": 37,
-      "lastMatchId": "tlP20OtQ",
-      "lastMatchDate": 1795734000000,
+      "points": 49,
+      "played": 38,
+      "lastMatchId": "UBSNIQDi",
+      "lastMatchDate": 1796257800000,
       "recent": [
+        {
+          "id": "UBSNIQDi",
+          "date": 1796257800000,
+          "home": "Athletico-PR",
+          "away": "São Paulo",
+          "hg": 1,
+          "ag": 1,
+          "round": "Rodada 38",
+          "points": 1,
+          "opponent": "Athletico-PR",
+          "venue": "Fora",
+          "score": "1–1"
+        },
         {
           "id": "tlP20OtQ",
           "date": 1795734000000,
@@ -1404,32 +1417,32 @@
           "opponent": "Cruzeiro",
           "venue": "Fora",
           "score": "0–2"
-        },
-        {
-          "id": "U3fuDcW8",
-          "date": 1790982000000,
-          "home": "São Paulo",
-          "away": "Santos",
-          "hg": 1,
-          "ag": 2,
-          "round": "Rodada 21",
-          "points": 0,
-          "opponent": "Santos",
-          "venue": "Casa",
-          "score": "1–2"
         }
       ],
-      "goalsFor": 43,
-      "goalsAgainst": 42
+      "goalsFor": 44,
+      "goalsAgainst": 43
     },
     {
       "id": 147,
       "name": "Coritiba",
-      "points": 46,
-      "played": 37,
-      "lastMatchId": "feR891Jt",
-      "lastMatchDate": 1795978800000,
+      "points": 47,
+      "played": 38,
+      "lastMatchId": "xvqaKIXb",
+      "lastMatchDate": 1796257800000,
       "recent": [
+        {
+          "id": "xvqaKIXb",
+          "date": 1796257800000,
+          "home": "Palmeiras",
+          "away": "Coritiba",
+          "hg": 1,
+          "ag": 1,
+          "round": "Rodada 38",
+          "points": 1,
+          "opponent": "Palmeiras",
+          "venue": "Fora",
+          "score": "1–1"
+        },
         {
           "id": "feR891Jt",
           "date": 1795978800000,
@@ -1546,32 +1559,32 @@
           "opponent": "Fluminense",
           "venue": "Fora",
           "score": "0–4"
-        },
-        {
-          "id": "AFN2tZED",
-          "date": 1789860600000,
-          "home": "Vasco",
-          "away": "Coritiba",
-          "hg": 5,
-          "ag": 0,
-          "round": "",
-          "points": 0,
-          "opponent": "Vasco",
-          "venue": "Fora",
-          "score": "0–5"
         }
       ],
-      "goalsFor": 43,
-      "goalsAgainst": 54
+      "goalsFor": 44,
+      "goalsAgainst": 55
     },
     {
       "id": 136,
       "name": "Vitória",
       "points": 44,
-      "played": 37,
-      "lastMatchId": "S8PG7ulg",
-      "lastMatchDate": 1795978800000,
+      "played": 38,
+      "lastMatchId": "jmAt2yIU",
+      "lastMatchDate": 1796257800000,
       "recent": [
+        {
+          "id": "jmAt2yIU",
+          "date": 1796257800000,
+          "home": "Vasco",
+          "away": "Vitória",
+          "hg": 3,
+          "ag": 0,
+          "round": "",
+          "points": 0,
+          "opponent": "Vasco",
+          "venue": "Fora",
+          "score": "0–3"
+        },
         {
           "id": "S8PG7ulg",
           "date": 1795978800000,
@@ -1688,32 +1701,32 @@
           "opponent": "Chapecoense",
           "venue": "Casa",
           "score": "4–0"
-        },
-        {
-          "id": "QDY1rG1b",
-          "date": 1789930800000,
-          "home": "Vitória",
-          "away": "Cruzeiro",
-          "hg": 1,
-          "ag": 3,
-          "round": "Rodada 28",
-          "points": 0,
-          "opponent": "Cruzeiro",
-          "venue": "Casa",
-          "score": "1–3"
         }
       ],
       "goalsFor": 44,
-      "goalsAgainst": 57
+      "goalsAgainst": 60
     },
     {
       "id": 120,
       "name": "Botafogo",
       "points": 43,
-      "played": 37,
-      "lastMatchId": "lfxHxLlJ",
-      "lastMatchDate": 1795910400000,
+      "played": 38,
+      "lastMatchId": "tCkjMv3n",
+      "lastMatchDate": 1796257800000,
       "recent": [
+        {
+          "id": "tCkjMv3n",
+          "date": 1796257800000,
+          "home": "Santos",
+          "away": "Botafogo",
+          "hg": 4,
+          "ag": 0,
+          "round": "Rodada 38",
+          "points": 0,
+          "opponent": "Santos",
+          "venue": "Fora",
+          "score": "0–4"
+        },
         {
           "id": "lfxHxLlJ",
           "date": 1795910400000,
@@ -1830,32 +1843,32 @@
           "opponent": "Vasco",
           "venue": "Casa",
           "score": "1–2"
-        },
-        {
-          "id": "4zWUq8L5",
-          "date": 1789848000000,
-          "home": "Mirassol",
-          "away": "Botafogo",
-          "hg": 2,
-          "ag": 0,
-          "round": "Rodada 28",
-          "points": 0,
-          "opponent": "Mirassol",
-          "venue": "Fora",
-          "score": "0–2"
         }
       ],
       "goalsFor": 48,
-      "goalsAgainst": 60
+      "goalsAgainst": 64
     },
     {
       "id": 7848,
       "name": "Mirassol",
       "points": 44,
-      "played": 37,
-      "lastMatchId": "8b9sgtZa",
-      "lastMatchDate": 1795987800000,
+      "played": 38,
+      "lastMatchId": "nm3wBEfo",
+      "lastMatchDate": 1796257800000,
       "recent": [
+        {
+          "id": "nm3wBEfo",
+          "date": 1796257800000,
+          "home": "Grêmio",
+          "away": "Mirassol",
+          "hg": 1,
+          "ag": 0,
+          "round": "Rodada 38",
+          "points": 0,
+          "opponent": "Grêmio",
+          "venue": "Fora",
+          "score": "0–1"
+        },
         {
           "id": "8b9sgtZa",
           "date": 1795987800000,
@@ -1972,32 +1985,32 @@
           "opponent": "Red Bull Bragantino",
           "venue": "Fora",
           "score": "1–1"
-        },
-        {
-          "id": "4zWUq8L5",
-          "date": 1789848000000,
-          "home": "Mirassol",
-          "away": "Botafogo",
-          "hg": 2,
-          "ag": 0,
-          "round": "Rodada 28",
-          "points": 3,
-          "opponent": "Botafogo",
-          "venue": "Casa",
-          "score": "2–0"
         }
       ],
       "goalsFor": 42,
-      "goalsAgainst": 49
+      "goalsAgainst": 50
     },
     {
       "id": 133,
       "name": "Vasco da Gama",
-      "points": 50,
-      "played": 37,
-      "lastMatchId": "UDcjiK3C",
-      "lastMatchDate": 1795991400000,
+      "points": 53,
+      "played": 38,
+      "lastMatchId": "jmAt2yIU",
+      "lastMatchDate": 1796257800000,
       "recent": [
+        {
+          "id": "jmAt2yIU",
+          "date": 1796257800000,
+          "home": "Vasco",
+          "away": "Vitória",
+          "hg": 3,
+          "ag": 0,
+          "round": "",
+          "points": 3,
+          "opponent": "Vitória",
+          "venue": "Casa",
+          "score": "3–0"
+        },
         {
           "id": "UDcjiK3C",
           "date": 1795991400000,
@@ -2114,32 +2127,32 @@
           "opponent": "Remo",
           "venue": "Casa",
           "score": "0–0"
-        },
-        {
-          "id": "bLLlZBOp",
-          "date": 1791415800000,
-          "home": "Botafogo",
-          "away": "Vasco",
-          "hg": 1,
-          "ag": 2,
-          "round": "",
-          "points": 3,
-          "opponent": "Botafogo",
-          "venue": "Fora",
-          "score": "2–1"
         }
       ],
-      "goalsFor": 49,
+      "goalsFor": 52,
       "goalsAgainst": 52
     },
     {
       "id": 131,
       "name": "Corinthians",
-      "points": 44,
-      "played": 37,
-      "lastMatchId": "0Y5Zf24m",
-      "lastMatchDate": 1795987800000,
+      "points": 47,
+      "played": 38,
+      "lastMatchId": "WzPvFrDG",
+      "lastMatchDate": 1796257800000,
       "recent": [
+        {
+          "id": "WzPvFrDG",
+          "date": 1796257800000,
+          "home": "Remo",
+          "away": "Corinthians",
+          "hg": 0,
+          "ag": 3,
+          "round": "Rodada 38",
+          "points": 3,
+          "opponent": "Remo",
+          "venue": "Fora",
+          "score": "3–0"
+        },
         {
           "id": "0Y5Zf24m",
           "date": 1795987800000,
@@ -2256,32 +2269,32 @@
           "opponent": "Internacional",
           "venue": "Fora",
           "score": "1–2"
-        },
-        {
-          "id": "dASMoUjg",
-          "date": 1789930800000,
-          "home": "Corinthians",
-          "away": "Fluminense",
-          "hg": 1,
-          "ag": 3,
-          "round": "Rodada 28",
-          "points": 0,
-          "opponent": "Fluminense",
-          "venue": "Casa",
-          "score": "1–3"
         }
       ],
-      "goalsFor": 44,
+      "goalsFor": 47,
       "goalsAgainst": 44
     },
     {
       "id": 119,
       "name": "Internacional",
       "points": 41,
-      "played": 37,
-      "lastMatchId": "GUebkbYO",
-      "lastMatchDate": 1795987800000,
+      "played": 38,
+      "lastMatchId": "G4C7GzXN",
+      "lastMatchDate": 1796257800000,
       "recent": [
+        {
+          "id": "G4C7GzXN",
+          "date": 1796257800000,
+          "home": "Cruzeiro",
+          "away": "Internacional",
+          "hg": 3,
+          "ag": 2,
+          "round": "Rodada 38",
+          "points": 0,
+          "opponent": "Cruzeiro",
+          "venue": "Fora",
+          "score": "2–3"
+        },
         {
           "id": "GUebkbYO",
           "date": 1795987800000,
@@ -2398,32 +2411,32 @@
           "opponent": "Corinthians",
           "venue": "Casa",
           "score": "2–1"
-        },
-        {
-          "id": "0rZDmjMt",
-          "date": 1789862400000,
-          "home": "São Paulo",
-          "away": "Internacional",
-          "hg": 1,
-          "ag": 0,
-          "round": "Rodada 28",
-          "points": 0,
-          "opponent": "São Paulo",
-          "venue": "Fora",
-          "score": "0–1"
         }
       ],
-      "goalsFor": 42,
-      "goalsAgainst": 49
+      "goalsFor": 44,
+      "goalsAgainst": 52
     },
     {
       "id": 130,
       "name": "Grêmio",
-      "points": 41,
-      "played": 37,
-      "lastMatchId": "0Y5Zf24m",
-      "lastMatchDate": 1795987800000,
+      "points": 44,
+      "played": 38,
+      "lastMatchId": "nm3wBEfo",
+      "lastMatchDate": 1796257800000,
       "recent": [
+        {
+          "id": "nm3wBEfo",
+          "date": 1796257800000,
+          "home": "Grêmio",
+          "away": "Mirassol",
+          "hg": 1,
+          "ag": 0,
+          "round": "Rodada 38",
+          "points": 3,
+          "opponent": "Mirassol",
+          "venue": "Casa",
+          "score": "1–0"
+        },
         {
           "id": "0Y5Zf24m",
           "date": 1795987800000,
@@ -2540,32 +2553,32 @@
           "opponent": "Remo",
           "venue": "Fora",
           "score": "1–1"
-        },
-        {
-          "id": "C6IotQKU",
-          "date": 1789912800000,
-          "home": "Grêmio",
-          "away": "Palmeiras",
-          "hg": 0,
-          "ag": 0,
-          "round": "Rodada 28",
-          "points": 1,
-          "opponent": "Palmeiras",
-          "venue": "Casa",
-          "score": "0–0"
         }
       ],
-      "goalsFor": 41,
+      "goalsFor": 42,
       "goalsAgainst": 50
     },
     {
       "id": 1198,
       "name": "Remo",
       "points": 32,
-      "played": 37,
-      "lastMatchId": "tlP20OtQ",
-      "lastMatchDate": 1795734000000,
+      "played": 38,
+      "lastMatchId": "WzPvFrDG",
+      "lastMatchDate": 1796257800000,
       "recent": [
+        {
+          "id": "WzPvFrDG",
+          "date": 1796257800000,
+          "home": "Remo",
+          "away": "Corinthians",
+          "hg": 0,
+          "ag": 3,
+          "round": "Rodada 38",
+          "points": 0,
+          "opponent": "Corinthians",
+          "venue": "Casa",
+          "score": "0–3"
+        },
         {
           "id": "tlP20OtQ",
           "date": 1795734000000,
@@ -2682,32 +2695,32 @@
           "opponent": "Grêmio",
           "venue": "Casa",
           "score": "1–1"
-        },
-        {
-          "id": "MuSAtfWA",
-          "date": 1789853400000,
-          "home": "Remo",
-          "away": "Santos",
-          "hg": 1,
-          "ag": 2,
-          "round": "Rodada 28",
-          "points": 0,
-          "opponent": "Santos",
-          "venue": "Casa",
-          "score": "1–2"
         }
       ],
       "goalsFor": 42,
-      "goalsAgainst": 64
+      "goalsAgainst": 67
     },
     {
       "id": 132,
       "name": "Chapecoense",
-      "points": 24,
-      "played": 37,
-      "lastMatchId": "OzJP5JI5",
-      "lastMatchDate": 1795554000000,
+      "points": 25,
+      "played": 38,
+      "lastMatchId": "UXLX3cmI",
+      "lastMatchDate": 1796257800000,
       "recent": [
+        {
+          "id": "UXLX3cmI",
+          "date": 1796257800000,
+          "home": "Flamengo",
+          "away": "Chapecoense",
+          "hg": 0,
+          "ag": 0,
+          "round": "",
+          "points": 1,
+          "opponent": "Flamengo",
+          "venue": "Fora",
+          "score": "0–0"
+        },
         {
           "id": "OzJP5JI5",
           "date": 1795554000000,
@@ -2824,19 +2837,6 @@
           "opponent": "Athletico-PR",
           "venue": "Casa",
           "score": "1–4"
-        },
-        {
-          "id": "YDhJ7WU9",
-          "date": 1791414000000,
-          "home": "Vitória",
-          "away": "Chapecoense",
-          "hg": 4,
-          "ag": 0,
-          "round": "",
-          "points": 0,
-          "opponent": "Vitória",
-          "venue": "Fora",
-          "score": "0–4"
         }
       ],
       "goalsFor": 37,

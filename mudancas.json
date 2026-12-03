@@ -1,5 +1,131 @@
 {
   "current": {
+    "date": "2026-12-03",
+    "fetchedAt": "2026-12-03T04:05:27.079240+00:00",
+    "teams": [
+      {
+        "id": 127,
+        "name": "Flamengo",
+        "points": 82,
+        "played": 38
+      },
+      {
+        "id": 121,
+        "name": "Palmeiras",
+        "points": 75,
+        "played": 38
+      },
+      {
+        "id": 135,
+        "name": "Cruzeiro",
+        "points": 72,
+        "played": 38
+      },
+      {
+        "id": 124,
+        "name": "Fluminense",
+        "points": 63,
+        "played": 38
+      },
+      {
+        "id": 118,
+        "name": "Bahia",
+        "points": 60,
+        "played": 38
+      },
+      {
+        "id": 134,
+        "name": "Athletico Paranaense",
+        "points": 58,
+        "played": 38
+      },
+      {
+        "id": 128,
+        "name": "Santos",
+        "points": 56,
+        "played": 38
+      },
+      {
+        "id": 794,
+        "name": "Red Bull Bragantino",
+        "points": 53,
+        "played": 38
+      },
+      {
+        "id": 133,
+        "name": "Vasco da Gama",
+        "points": 53,
+        "played": 38
+      },
+      {
+        "id": 1062,
+        "name": "Atlético Mineiro",
+        "points": 52,
+        "played": 38
+      },
+      {
+        "id": 126,
+        "name": "São Paulo",
+        "points": 49,
+        "played": 38
+      },
+      {
+        "id": 131,
+        "name": "Corinthians",
+        "points": 47,
+        "played": 38
+      },
+      {
+        "id": 147,
+        "name": "Coritiba",
+        "points": 47,
+        "played": 38
+      },
+      {
+        "id": 136,
+        "name": "Vitória",
+        "points": 44,
+        "played": 38
+      },
+      {
+        "id": 7848,
+        "name": "Mirassol",
+        "points": 44,
+        "played": 38
+      },
+      {
+        "id": 130,
+        "name": "Grêmio",
+        "points": 44,
+        "played": 38
+      },
+      {
+        "id": 120,
+        "name": "Botafogo",
+        "points": 43,
+        "played": 38
+      },
+      {
+        "id": 119,
+        "name": "Internacional",
+        "points": 41,
+        "played": 38
+      },
+      {
+        "id": 1198,
+        "name": "Remo",
+        "points": 32,
+        "played": 38
+      },
+      {
+        "id": 132,
+        "name": "Chapecoense",
+        "points": 25,
+        "played": 38
+      }
+    ]
+  },
+  "before": {
     "date": "2026-12-02",
     "fetchedAt": "2026-12-02T10:57:35.762325+00:00",
     "teams": [
@@ -125,9 +251,13 @@
       }
     ]
   },
-  "before": {
-    "date": "2026-12-01",
-    "fetchedAt": "2026-12-01T12:15:43.539314+00:00",
+  "round": {
+    "number": 38,
+    "startedAt": "2026-12-03T00:30:00+00:00"
+  },
+  "roundBefore": {
+    "date": "2026-12-02",
+    "fetchedAt": "2026-12-02T10:57:35.762325+00:00",
     "teams": [
       {
         "id": 127,
@@ -242,136 +372,6 @@
         "name": "Remo",
         "points": 32,
         "played": 37
-      },
-      {
-        "id": 132,
-        "name": "Chapecoense",
-        "points": 24,
-        "played": 37
-      }
-    ]
-  },
-  "round": {
-    "number": 37,
-    "startedAt": "2026-11-26T23:00:00+00:00"
-  },
-  "roundBefore": {
-    "date": "2026-11-26",
-    "fetchedAt": "2026-11-26T21:56:44.995131+00:00",
-    "teams": [
-      {
-        "id": 127,
-        "name": "Flamengo",
-        "points": 80,
-        "played": 36
-      },
-      {
-        "id": 121,
-        "name": "Palmeiras",
-        "points": 74,
-        "played": 37
-      },
-      {
-        "id": 135,
-        "name": "Cruzeiro",
-        "points": 66,
-        "played": 36
-      },
-      {
-        "id": 124,
-        "name": "Fluminense",
-        "points": 63,
-        "played": 36
-      },
-      {
-        "id": 134,
-        "name": "Athletico Paranaense",
-        "points": 57,
-        "played": 36
-      },
-      {
-        "id": 118,
-        "name": "Bahia",
-        "points": 54,
-        "played": 36
-      },
-      {
-        "id": 1062,
-        "name": "Atlético Mineiro",
-        "points": 52,
-        "played": 36
-      },
-      {
-        "id": 794,
-        "name": "Red Bull Bragantino",
-        "points": 50,
-        "played": 36
-      },
-      {
-        "id": 128,
-        "name": "Santos",
-        "points": 50,
-        "played": 36
-      },
-      {
-        "id": 133,
-        "name": "Vasco da Gama",
-        "points": 47,
-        "played": 36
-      },
-      {
-        "id": 126,
-        "name": "São Paulo",
-        "points": 45,
-        "played": 36
-      },
-      {
-        "id": 147,
-        "name": "Coritiba",
-        "points": 45,
-        "played": 36
-      },
-      {
-        "id": 136,
-        "name": "Vitória",
-        "points": 44,
-        "played": 36
-      },
-      {
-        "id": 120,
-        "name": "Botafogo",
-        "points": 43,
-        "played": 36
-      },
-      {
-        "id": 131,
-        "name": "Corinthians",
-        "points": 41,
-        "played": 36
-      },
-      {
-        "id": 130,
-        "name": "Grêmio",
-        "points": 41,
-        "played": 36
-      },
-      {
-        "id": 7848,
-        "name": "Mirassol",
-        "points": 41,
-        "played": 36
-      },
-      {
-        "id": 119,
-        "name": "Internacional",
-        "points": 38,
-        "played": 36
-      },
-      {
-        "id": 1198,
-        "name": "Remo",
-        "points": 32,
-        "played": 36
       },
       {
         "id": 132,
@@ -4537,6 +4537,132 @@
           "name": "Chapecoense",
           "points": 24,
           "played": 37
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "fetchedAt": "2026-12-03T04:05:27.079240+00:00",
+      "teams": [
+        {
+          "id": 127,
+          "name": "Flamengo",
+          "points": 82,
+          "played": 38
+        },
+        {
+          "id": 121,
+          "name": "Palmeiras",
+          "points": 75,
+          "played": 38
+        },
+        {
+          "id": 135,
+          "name": "Cruzeiro",
+          "points": 72,
+          "played": 38
+        },
+        {
+          "id": 124,
+          "name": "Fluminense",
+          "points": 63,
+          "played": 38
+        },
+        {
+          "id": 118,
+          "name": "Bahia",
+          "points": 60,
+          "played": 38
+        },
+        {
+          "id": 134,
+          "name": "Athletico Paranaense",
+          "points": 58,
+          "played": 38
+        },
+        {
+          "id": 128,
+          "name": "Santos",
+          "points": 56,
+          "played": 38
+        },
+        {
+          "id": 794,
+          "name": "Red Bull Bragantino",
+          "points": 53,
+          "played": 38
+        },
+        {
+          "id": 133,
+          "name": "Vasco da Gama",
+          "points": 53,
+          "played": 38
+        },
+        {
+          "id": 1062,
+          "name": "Atlético Mineiro",
+          "points": 52,
+          "played": 38
+        },
+        {
+          "id": 126,
+          "name": "São Paulo",
+          "points": 49,
+          "played": 38
+        },
+        {
+          "id": 131,
+          "name": "Corinthians",
+          "points": 47,
+          "played": 38
+        },
+        {
+          "id": 147,
+          "name": "Coritiba",
+          "points": 47,
+          "played": 38
+        },
+        {
+          "id": 136,
+          "name": "Vitória",
+          "points": 44,
+          "played": 38
+        },
+        {
+          "id": 7848,
+          "name": "Mirassol",
+          "points": 44,
+          "played": 38
+        },
+        {
+          "id": 130,
+          "name": "Grêmio",
+          "points": 44,
+          "played": 38
+        },
+        {
+          "id": 120,
+          "name": "Botafogo",
+          "points": 43,
+          "played": 38
+        },
+        {
+          "id": 119,
+          "name": "Internacional",
+          "points": 41,
+          "played": 38
+        },
+        {
+          "id": 1198,
+          "name": "Remo",
+          "points": 32,
+          "played": 38
+        },
+        {
+          "id": 132,
+          "name": "Chapecoense",
+          "points": 25,
+          "played": 38
         }
       ]
     }
